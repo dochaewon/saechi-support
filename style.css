@@ -1,0 +1,8 @@
+:root{--bg:#1c120e;--card:#2b1d17;--ink:#fff6ee;--dim:#d8c3b4;--accent:#fac27a;--hot:#fa734d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Hiragino Sans","Noto Sans",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+html[lang=ja] body{word-break:normal}main,header,footer{max-width:920px;margin:0 auto;padding:0 20px}header{display:flex;gap:14px;align-items:center;padding-top:18px;flex-wrap:wrap}
+header img{width:40px;height:40px;border-radius:10px}header b{margin-right:auto}a{color:var(--accent)}h1{font-size:clamp(32px,7vw,52px);line-height:1.15;margin:44px 0 14px}h2{font-size:25px;margin:52px 0 14px;line-height:1.3}
+.lead{font-size:19px;color:var(--dim);max-width:40em}.cta{display:inline-block;margin:14px 0 6px;padding:15px 26px;border-radius:18px;background:var(--hot);color:#2a0d04;font-weight:800;text-decoration:none}
+.shots{display:flex;gap:14px;overflow-x:auto;padding-bottom:10px}.shots img{width:230px;height:auto;border-radius:18px;flex:none}ol,ul{padding-left:1.3em}li{margin:7px 0}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:11px 8px;border-bottom:1px solid #4a342a}th{width:7.5em;color:var(--dim);font-weight:600}
+details{background:var(--card);border-radius:14px;padding:13px 16px;margin:9px 0}summary{font-weight:700;cursor:pointer}details p{margin:8px 0 2px;color:var(--dim)}footer{padding:44px 20px 60px;color:var(--dim);font-size:15px}
